@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">أثير</string>
+    <string name="app_subtitle">مكتبتك الشخصية للفيديو والاستماع</string>
+
+    <!-- Actions & Buttons -->
+    <string name="action_add_videos">إضافة فيديوهات</string>
+    <string name="action_add_from_gallery">من المعرض</string>
+    <string name="action_add_from_files">من الملفات</string>
+    <string name="action_background_mode">وضع الاستماع في الخلفية</string>
+    <string name="action_video_mode">العودة للفيديو</string>
+    <string name="action_sleep_timer">مؤقت النوم</string>
+    <string name="action_cancel_timer">إلغاء المؤقت</string>
+    <string name="action_activate_timer">تفعيل المؤقت</string>
+    <string name="action_repeat_continuous">التكرار المستمر</string>
+    <string name="action_repeat_on">مفعّل</string>
+    <string name="action_repeat_off">متوقف</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_play">تشغيل</string>
+    <string name="action_pause">إيقاف مؤقت</string>
+    <string name="action_next">الفيديو التالي</string>
+    <string name="action_previous">الفيديو السابق</string>
+    <string name="action_seek_backward">رجوع 10 ثوانٍ</string>
+    <string name="action_seek_forward">تقديم 10 ثوانٍ</string>
+    <string name="action_fullscreen">ملء الشاشة</string>
+    <string name="action_exit_fullscreen">إنهاء ملء الشاشة</string>
+    <string name="action_move_up">نقل للأعلى</string>
+    <string name="action_move_down">نقل للأسفل</string>
+
+    <!-- Library & States -->
+    <string name="library_title">قائمة التشغيل</string>
+    <string name="library_count_format">%1$d فيديو</string>
+    <string name="library_empty_title">مكتبتك فارغة حالياً</string>
+    <string name="library_empty_subtitle">أضف فيديوهاتك المفضلة من الجهاز لحفظها محلياً وتشغيلها في أي وقت حتى مع قفل الشاشة.</string>
+    <string name="importing_videos">جاري حفظ الفيديوهات محلياً…</string>
+    <string name="importing_progress_format">تم حفظ %1$d من %2$d</string>
+    <string name="import_success_format">تمت إضافة %1$d فيديو إلى المكتبة</string>
+    <string name="import_error">تعذّر حفظ بعض الفيديوهات، يرجى المحاولة مجدداً</string>
+
+    <!-- Player & Audio Mode -->
+    <string name="now_playing_label">قيد التشغيل الآن</string>
+    <string name="background_mode_active_badge">وضع الاستماع النشط • يعمل مع قفل الشاشة</string>
+    <string name="background_mode_hint">الصوت مستمر مع عناصر التحكم على شاشة القفل وفي الإشعارات</string>
+    <string name="resumed_from_format">توقفت عند %1$s</string>
+    <string name="playback_speed_title">سرعة التشغيل</string>
+    <string name="autoplay_active_badge">تشغيل تلقائي متواصل</string>
+
+    <!-- Sleep Timer Sheet -->
+    <string name="sleep_timer_title">مؤقت النوم</string>
+    <string name="sleep_timer_subtitle">سيتوقف الصوت والفيديو تلقائياً عند انتهاء الوقت حتى لو كانت الشاشة مقفولة.</string>
+    <string name="sleep_timer_preset_15">15 دقيقة</string>
+    <string name="sleep_timer_preset_30">30 دقيقة</string>
+    <string name="sleep_timer_preset_60">60 دقيقة</string>
+    <string name="sleep_timer_custom_label">أو أدخل وقتاً مخصصاً (بالدقائق)</string>
+    <string name="sleep_timer_custom_placeholder">مثال: 45</string>
+    <string name="sleep_timer_remaining_label">الوقت المتبقي قبل الإيقاف التلقائي</string>
+    <string name="sleep_timer_invalid_minutes">أدخل رقماً صحيحاً أكبر من صفر</string>
+    <string name="sleep_timer_finished_message">انتهى مؤقت النوم وتم إيقاف التشغيل تلقائياً</string>
+
+    <!-- Delete Confirmation -->
+    <string name="delete_dialog_title">حذف الفيديو من المكتبة؟</string>
+    <string name="delete_dialog_message">سيتم حذف \"%1$s\" نهائياً من مكتبة أثير المحلية.</string>
+
+    <!-- Add Picker Sheet -->
+    <string name="add_picker_title">إضافة فيديوهات إلى المكتبة</string>
+    <string name="add_picker_gallery_desc">اختيار فيديو أو أكثر بسرعة من معرض الجهاز</string>
+    <string name="add_picker_files_desc">تصفح مجلدات الجهاز واختيار ملفات فيديو</string>
+
+    <!-- Notification & Media Session -->
+    <string name="media_artist_default">مكتبة أثير</string>
+    <string name="local_library_badge">مكتبة محلية</string>
+</resources>
